@@ -1,10 +1,13 @@
-package test;
+
 import java.util.Scanner;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class Hello {
-
+	/** 
+	 * Hello class welcoming the user and asking him/her to enter his/her first and last names, then displays them.
+	*/
+		
 	public static void main(String[] args) {
 		System.out.println("Bonjour et bienvenue dans mon programme Java");
 		
@@ -13,6 +16,9 @@ public class Hello {
 		
 		Pattern p = Pattern.compile("^[a-zA-Z]+$"); 
 		while (true){
+			/**
+			 * Asks the lastanme then keep it in a variable.
+			 */
 			System.out.println("Quel est votre nom?");
 			lastname = scan.nextLine();
 			Matcher m = p.matcher(lastname);
@@ -25,6 +31,9 @@ public class Hello {
 			
 		}
 		while (true) {
+			/**
+			 * Asks the firstanme then keep it in a variable.
+			 */
 			System.out.println("Quel est votre prénom?");
 			firstname = scan.nextLine();
 			Matcher m = p.matcher(firstname);
